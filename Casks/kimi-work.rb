@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
 cask "kimi-work" do
-  version "3.2.27"
+  version "3.2.28"
 
   url "https://kimi-img.moonshot.cn/app/download/mac/kimi_#{version}.dmg"
-  sha256 "f1ce405a1cd1f6bdc3560b70b65efcad45872ddb4616b64ff361575783527ee7"
+  sha256 "37529b0ee63f5a125dcd6ee9930f02d732311ff49313f4b75a1379e5402dcc63"
 
   name "Kimi"
   desc "AI-powered work assistant by Moonshot AI"
